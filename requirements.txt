@@ -1,0 +1,32 @@
+
+# ── Core numeric / scientific ────────────────────────────────
+numpy==1.26.4          
+scipy==1.15.2             
+
+# ── Audio processing ─────────────────────────────────────────
+librosa==0.11.0             
+soundfile==0.13.1          
+audioread==3.1.0           
+soxr==0.5.0.post1         
+pooch==1.9.0               
+# ── Deep learning ────────────────────────────────────────────
+torch==2.6.0                
+torchaudio==2.6.0          
+
+# ── Machine learning utilities ───────────────────────────────
+scikit-learn==1.6.1         
+joblib==1.4.2             
+threadpoolctl==3.5.0     
+
+# ── Visualisation ─────── 
+matplotlib==3.10.1          
+# ── Progress / utility ───────────────────────────────────────
+tqdm==4.67.1              
+
+ 
+numba==0.61.0          
+llvmlite==0.44.0           
+cffi==1.17.1               
+lazy_loader==0.4         
+decorator==5.1.1         
+msgpack==1.1.0             

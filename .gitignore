@@ -1,0 +1,98 @@
+# =========================
+# 🔐 Environment Variables
+# =========================
+.env
+.env.*
+!.env.example
+
+# =========================
+# 🐍 Python
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.Python
+
+# Packaging
+*.egg
+*.egg-info/
+dist/
+build/
+wheels/
+pip-wheel-metadata/
+
+# =========================
+# 🌱 Virtual Environments
+# =========================
+.venv/
+venv/
+env/
+ENV/
+
+# =========================
+# 🧪 Testing & Coverage
+# =========================
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+.tox/
+
+# =========================
+# 🔍 Type Checking / Lint
+# =========================
+.mypy_cache/
+.dmypy.json
+.pytype/
+.ruff_cache/
+
+# =========================
+# 📊 Data & Large Files (IMPORTANT 🚨)
+# =========================
+data/
+datasets/
+
+# Audio files
+*.wav
+*.mp3
+*.flac
+
+# ML feature / model files
+*.npz
+*.npy
+*.h5
+*.pt
+*.pth
+*.ckpt
+
+# Logs & experiment tracking
+logs/
+wandb/
+mlruns/
+
+# =========================
+# 🤗 Cache
+# =========================
+.cache/
+huggingface/
+
+# =========================
+# 📓 Jupyter
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# 💻 IDEs & Editors
+# =========================
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# =========================
+# 🖥️ OS Files
+# =========================
+.DS_Store
+Thumbs.db
